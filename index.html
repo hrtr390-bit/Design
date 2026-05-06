@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photoes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="container">
+        <section class="image">
+            <div id="imgs">
+                <img id="img">
+                <canvas id="canvas"></canvas>
+            </div>
+            <label for="upload">Upload</label>
+            <input type="file" onchange="Upload()" id="upload">
+        </section>
+        <article class="inp">
+            <label for="saturate">Saturate</label>
+            <input type="range"  id="saturate" min="0" max="200" value="100">
+
+            <label for="brightness">Brightness</label>
+            <input type="range"  id="brightness" min="0" max="200" value="100">
+            <label for="contrast">Contrast</label>
+            <input type="range"  id="contrast" min="0" max="200" value="100">
+            <label for="sepia">Sepia</label>
+            <input type="range"  id="sepia" min="0" max="200" value="0">
+            <label for="grayscale">Grayscale</label>
+            <input type="range"  id="grayscale" step="0.1" min="0" max="1" value="0">
+            <label for="blur">Blur</label>
+            <input type="range"  id="blur" step="0.1" min="0" max="10" value="0">
+            <label for="hue-rotate">Hue-rotate</label>
+            <input type="range"  id="hue-rotate" min="0" max="350" value="0">
+            <div class="btn">
+                <button onclick="Reset()" id="reset">Reset</button>
+                <button id="download">Download</button>
+            </div>
+        </article>
+        
+    </section>
+    <script src="main.js"></script>
+</body>
+</html>

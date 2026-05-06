@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    color: #fff;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #111;
+    min-height: 100vh;
+    min-width: 100%;
+}
+.container{
+    display: grid;
+    grid-template-columns: 3fr 4fr;
+    width: min(80%,1500px);
+    height: min(80vh,1200px);
+    background-color: #333;
+    border-radius: 20px;
+    justify-content: space-between;
+}
+.inp{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    
+    direction: rtl;
+    margin: 10px;
+}
+.image{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+#imgs{
+    max-width: 400px;
+    max-height: 400px;
+    margin: 10px;
+}
+.btn{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 10px;
+
+
+}
+img{
+    width: 100%;
+    border-radius: 15px;
+
+}
+input{
+    width: 90%;
+    cursor: pointer;
+
+}
+button{
+    cursor: pointer;
+    color: #111;
+    padding: 8px 16px;
+    border-radius: 10px;
+    border: none;
+}
+.btn button:hover{
+background-color: #b1b0b0;
+}
+.btn button:active{
+background-color: #444;
+color: white;
+transform: scale(1.1);
+}
+.image input{
+    display: none;
+}
+.image label{
+    padding: 8px 20px;
+    border: 2px dashed white;
+    cursor: pointer;
+}
+@media screen and (max-width: 600px) {
+    .container{
+        display: grid;
+    height:min(100vh,1200px) ;
+    grid-template-rows: 2fr 3fr;
+    grid-template-columns: 1fr;
+    }
+}
+
